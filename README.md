@@ -7,7 +7,7 @@
 
 En este laboratorio práctico simulamos un escenario completo de intrusión en entorno controlado: desde la preparación de una máquina víctima en Ubuntu 24.04 con usuarios configurados con contraseñas débiles, hasta el reconocimiento de red, ataque de fuerza bruta sobre el servicio SSH desde Kali Linux y la posterior fase de enumeración interna para buscar vías de escalada de privilegios.
 
-> 🌐 También disponible en formato web: [Terminal operativa](https://0xblackcanary.github.io/SSH-Post-Explotacion-Ubuntu/)
+> 🌐 También disponible en formato web: [Terminal operativa](https://0xblackcanary.github.io/Laboratorio-Propio-SSH-Post-Explotaci-n-en-Ubuntu/)
 
 **Kali Linux · Ubuntu 24.04 · Nmap · Hydra · SSH · Post-Exploitation · Blue Team Logs**
 
