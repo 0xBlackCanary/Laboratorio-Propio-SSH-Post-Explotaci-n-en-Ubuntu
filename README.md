@@ -3,7 +3,7 @@
 ![Laboratorio Propio](https://img.shields.io/badge/Laboratorio_Propio-VirtualBox-cc44ff?style=for-the-badge)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu_24.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-[![Version Web](https://img.shields.io/badge/Version_Web-Terminal_Operativa-1aff8c?style=for-the-badge&logo=githubpages&logoColor=black)](https://0xblackcanary.github.io/SSH-Post-Explotacion-Ubuntu/)
+[![Version Web](https://img.shields.io/badge/Version_Web-Terminal_Operativa-1aff8c?style=for-the-badge&logo=githubpages&logoColor=black)](https://0xblackcanary.github.io/Laboratorio-Propio-SSH-Post-Explotaci-n-en-Ubuntu/)
 
 En este laboratorio práctico simulamos un escenario completo de intrusión en entorno controlado: desde la preparación de una máquina víctima en Ubuntu 24.04 con usuarios configurados con contraseñas débiles, hasta el reconocimiento de red, ataque de fuerza bruta sobre el servicio SSH desde Kali Linux y la posterior fase de enumeración interna para buscar vías de escalada de privilegios.
 
